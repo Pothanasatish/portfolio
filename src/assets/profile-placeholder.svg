@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1630" />
+      <stop offset="50%" stop-color="#101829" />
+      <stop offset="100%" stop-color="#1e1326" />
+    </linearGradient>
+    <radialGradient id="glow-violet" cx="28%" cy="24%" r="55%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="78%" cy="76%" r="55%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="silhouette-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="50%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+    <linearGradient id="body-fill" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#27273a" />
+      <stop offset="100%" stop-color="#141420" />
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" rx="200" fill="url(#bg-grad)" />
+  <rect width="400" height="400" rx="200" fill="url(#glow-violet)" />
+  <rect width="400" height="400" rx="200" fill="url(#glow-cyan)" />
+
+  <!-- Subtle concentric rings -->
+  <circle cx="200" cy="200" r="168" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+  <circle cx="200" cy="200" r="132" stroke="rgba(255,255,255,0.04)" stroke-width="1" stroke-dasharray="4 6" />
+
+  <!-- Shoulders & torso -->
+  <path
+    d="M78 368C86 296 135 256 200 256C265 256 314 296 322 368"
+    fill="url(#body-fill)"
+    stroke="url(#silhouette-grad)"
+    stroke-width="2.5"
+    stroke-opacity="0.7"
+  />
+
+  <!-- Head -->
+  <circle
+    cx="200"
+    cy="164"
+    r="58"
+    fill="url(#body-fill)"
+    stroke="url(#silhouette-grad)"
+    stroke-width="2.5"
+    stroke-opacity="0.85"
+  />
+
+  <!-- Subtle rim highlight -->
+  <path
+    d="M162 128C174 115 192 110 212 113"
+    stroke="#ffffff"
+    stroke-opacity="0.22"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+</svg>
