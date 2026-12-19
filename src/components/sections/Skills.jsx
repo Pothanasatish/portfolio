@@ -13,12 +13,9 @@ import {
   SiExpress,
   SiMongodb,
   SiFirebase,
-  SiSqlite,
   SiNumpy,
   SiPandas,
-  SiTensorflow,
   SiPostman,
-  SiJupyter,
 } from "react-icons/si";
 import portfolio from "../../data/portfolio";
 import SectionHeading from "../ui/SectionHeading";
@@ -40,13 +37,10 @@ const TECH_ROW_1 = [
 const TECH_ROW_2 = [
   { name: "MongoDB", icon: SiMongodb, color: "#4ade80" },
   { name: "Firebase", icon: SiFirebase, color: "#fbbf24" },
-  { name: "SQLite", icon: SiSqlite, color: "#38bdf8" },
-  { name: "TensorFlow", icon: SiTensorflow, color: "#fb923c" },
   { name: "NumPy", icon: SiNumpy, color: "#60a5fa" },
   { name: "Pandas", icon: SiPandas, color: "#a78bfa" },
   { name: "Git", icon: FaGitAlt, color: "#f87171" },
   { name: "GitHub", icon: FaGithub, color: "#e5e7eb" },
-  { name: "Jupyter", icon: SiJupyter, color: "#fb923c" },
   { name: "Postman", icon: SiPostman, color: "#f97316" },
 ];
 

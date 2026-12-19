@@ -20,7 +20,7 @@ const portfolio = {
   email: "jonnalasatish24@gmail.com",
   phone: "+91 6309738059",
   photo: profilePhoto,
-  resumeLink: "#",
+  resumeLink: `${import.meta.env.BASE_URL}resume.pdf`,
   socials: [
     {
       name: "GitHub (satish344)",
@@ -81,7 +81,7 @@ const portfolio = {
     {
       category: "Databases",
       accent: "#a78bfa",
-      items: ["MongoDB", "Firebase", "SQLite"],
+      items: ["MongoDB", "Firebase"],
     },
     {
       category: "AI / Machine Learning",
@@ -89,8 +89,6 @@ const portfolio = {
       items: [
         "NumPy",
         "Pandas",
-        "TensorFlow",
-        "Matplotlib",
         "Machine Learning Fundamentals",
       ],
     },
@@ -101,7 +99,6 @@ const portfolio = {
         "Git",
         "GitHub",
         "VS Code",
-        "Jupyter Notebook",
         "Google Colab",
         "Postman",
       ],
@@ -127,18 +124,18 @@ const portfolio = {
       tags: ["React 18", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
       category: "Full-Stack",
       github: "https://github.com/Pothanasatish/Event_Management",
-      demo: "",
+      demo: "https://event-management-2-s4te.onrender.com",
       gradient: ["#22d3ee", "#f472b6"],
     },
     {
-      id: "echo-tune",
-      title: "EchoTune",
+      id: "focustrack-ai",
+      title: "FocusTrack AI",
       description:
-        "Cross-platform Flutter music player built with Riverpod state management, just_audio background playback, GoRouter navigation, and Firebase Authentication, Firestore, and Storage.",
-      tags: ["Flutter", "Dart", "Firebase", "Riverpod", "just_audio"],
-      category: "Mobile",
-      github: "https://github.com/Pothanasatish/music_player",
-      demo: "",
+        "AI-powered productivity and digital attention management system featuring Python desktop activity monitoring (PyWin32, psutil), Chrome extension tracking, focus analytics, FastAPI + SQLite backend, and Groq API insights.",
+      tags: ["Python", "FastAPI", "SQLite", "React", "Chrome Extension", "Groq API"],
+      category: "AI",
+      github: "https://github.com/Pothanasatish/Focus_Track_AI",
+      demo: "https://focus-track-ai.onrender.com",
       gradient: ["#f472b6", "#8b5cf6"],
     },
     {
