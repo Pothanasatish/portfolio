@@ -20,7 +20,7 @@ const portfolio = {
   email: "jonnalasatish24@gmail.com",
   phone: "+91 6309738059",
   photo: profilePhoto,
-  resumeLink: `${import.meta.env.BASE_URL}resume.pdf`,
+  resumeLink: "#",
   socials: [
     {
       name: "GitHub (satish344)",
